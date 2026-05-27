@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LF Tortugas- informacion sobre tortugas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <h1>LF Tortugas</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="toptortugas.html">Top Tortugas</a>
+             <a href="curiosidades.html">curiosidades</a>            
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section id="inicio" class="tarjeta">
+        <div ></div>
+        <h2>Bienvenido</h2>
+        <p>Somos una página dedicada a recolectar información sobre las tortugas.</p>
+        <p>Toda la información que necesitas sobre ellas está aquí.</p>
+        <div class="slider">                
+            <img src="imagenes usadas\tortuga-sulcata-tierra.webp" class ="slide active">
+            <img src="imagenes usadas\tortugas de rio panoramica.webp" class="slide">
+            <img src="imagenes usadas\Dermochelys coriacea.webp" class="slide">
+
+         <button id="prev" class="control">&#10094;</button>
+         <button id="next" class="control">&#10095;</button>
+
+          <button id="boton-slider">pongame 10 maestra </button>
+        </div>s
+      
+    </section>
+    <div class="texto-tortugas">  
+        <span> videos sobre tortugas:</span> </div>
+    <div class="texto-tortugas">
+
+        <span>Tortugas terrestres</span>
+        <span>Tortugas marinas</span>
+        <span>Tortugas de agua dulce</span>
+    </div>
+
+    <div class="galeria-tortugas">
+        <a href="https://www.youtube.com/watch?v=318KIqv9B9Y" target="_blank">
+            <img src="imagenes usadas\tortuga inicio.jpg" alt="Tortuga 1" onerror="this.src='https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=400&q=80'">
+        </a>
+        <a href="https://www.youtube.com/watch?v=DUIjAe3zcas" target="_blank">
+            <img src="imagenes usadas\Dermochelys coriacea.webp" alt="Tortuga 2" onerror="this.src='https://images.unsplash.com/photo-1518467166778-b88f373ffec7?w=400&q=80'">
+        </a>
+        <a href="https://www.youtube.com/watch?v=yiFYeyGVFiw" target="_blank">
+            <img src="imagenes usadas\tortuga_de_orejas_rojas_trachemys_scripta.webp" alt="Tortuga 3" onerror="this.src='https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?w=400&q=80'">
+        </a>
+    </div>
+
+    <section id="top-tortugas" class="tarjeta">
+        <h2>Top Tortugas</h2>
+        <div class="grid-informacion">
+            <div>
+                <h3>Especies Marinas</h3>
+                <p>Conoce a las majestuosas tortugas que viajan miles de kilómetros por los océanos del mundo.</p>
+            </div>
+            <div>
+                <h3>Especies Terrestres</h3>
+                <p>Descubre las especies de tortugas de tierra y sus increíbles adaptaciones.</p>
+            </div>
+            <div>
+                <h3>Especies de agua dulce</h3>
+                <p>Descubre las tprtugas que viven en ríos, lagos y pantanos.</p>
+            </div>
+
+        </div class="grid-informacion">
+             <div style="padding: 20px; text-align: center;">
+        <a href="toptortugas.html" class="volver-inicio">Ver mas tortugas curiosas</a>
+        </div>
+        </div>
+
+    </section>
+
+    <section id="conservacion" class="tarjeta">
+        <h2>Sobre las tortugas</h2>
+        <h3>Su importancia</h3>
+        <p>"Las tortugas son fundamentales para mantener el equilibrio en sus hábitats, como los arrecifes de coral."</p>
+        <h3>Principales amenazas</h3>
+        <p>"Enfrentan peligros por plásticos, pesca incidental y cambio climático."</p>
+    </section>
+
+    <section id="interactivo" class="tarjeta seccion-interactiva">
+        <h2>Datos Curiosos Interactivos</h2>
+        <p>Haz clic en las imágenes para descubrir más información.</p>
+        
+      <div class="tech-container">
+     <div class="tech" data-info="Las tortugas marinas pueden migrar miles de kilómetros entre sus áreas de alimentación y anidación.">
+        <img src="imagenes usadas\Dermochelys coriacea.webp" alt="Tortuga Marina" onerror="this.src='https://images.unsplash.com/photo-1518467166778-b88f373ffec7?w=100&q=80'">
+        <span>Tortuga Marina</span>
+     </div>
+    
+     <div class="tech" data-info="Las tortugas terrestres pueden vivir más de 100 años, siendo algunas de las criaturas más longevas del planeta.">
+        <img src="imagenes usadas\sulcata pequeña.webp" alt="Tortuga Terrestre" onerror="this.src='https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?w=100&q=80'">
+        <span>Tortuga sulcata</span>
+     </div>
+
+     <div class="tech" data-info="Estas tortugas habitan en ríos de poco caudal, lagunas y pantanos con vegetación abundante.">
+        <img src="imagenes usadas\tortuga_de_rio_arriba_De _tronco.webp" alt="Tortuga de Río" onerror="this.src='https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=100&q=80'">
+        <span>Tortuga de Rio uwu kawaiii</span>
+     </div>
+        </div>  
+         <div style="padding: 20px; text-align: center;">
+        <a href="curiosidades.html" class="volver-inicio">Ver mas curiosidades</a>
+      
+
+        <div id="info-tech-box" class="info-box">
+            </div>
+     </section>
+
+     <section id="contactos" class="tarjeta">
+        <h2>Contacto y Voluntariado</h2>
+        <p><strong>Ubicación:</strong> León Fonseca, Guasave, Sinaloa.</p>
+        <p><strong>Teléfono:</strong> 687-100-50-50</p>
+        <p><strong>Correo:</strong> info@rescatedetortugas.com</p>
+    </section>
+
+    <section id="ayuda" class="tarjeta centrado">
+        <h2>¿Cómo puedes ayudar?</h2>
+        <p>Únete a nuestras actividades de voluntariado o conoce proyectos locales.</p>
+        <br>
+        <a href="https://pronatura-noroeste.org/playa-ceuta-refugio-natural-tortugas-aves-migratorias/" target="_blank"
+         class="boton-ayuda">
+            Conoce el Refugio Playa Ceuta
+        </a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026, LF Tortugas - Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const techs = document.querySelectorAll(".tech");
+        const infobox = document.getElementById('info-tech-box');
+
+        techs.forEach(tech => {
+            tech.addEventListener('click', () => {
+                const info = tech.getAttribute('data-info');
+                infobox.textContent = info;
+                infobox.classList.add('mostrar'); // Usamos una clase CSS para la animación
+            });
+        });
+    });
+const slides = document.querySelectorAll('.slide');
+const nextBtn = document.querySelector('#next');
+const prevBtn = document.querySelector('#prev');
+let currentIndex = 0;
+
+function showSlide(index) {
+    // Quitar clase active de la imagen actual
+    slides[currentIndex].classList.remove('active');
+    
+    // Calcular nuevo índice
+    currentIndex = (index + slides.length) % slides.length;
+    
+    // Añadir clase active a la nueva imagen
+    slides[currentIndex].classList.add('active');
+}
+
+nextBtn.addEventListener('click', () => showSlide(currentIndex + 1));
+prevBtn.addEventListener('click', () => showSlide(currentIndex - 1));
+
+// Opcional: Cambio automático cada 5 segundos
+setInterval(() => showSlide(currentIndex + 1), 5000);
+
+</script>
+
+</body>
+</html>

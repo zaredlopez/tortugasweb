@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LF Tortugas - Crear Cuenta</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="tarjeta centrado" style="max-width: 400px; margin: 50px auto;">
+        <h2>Crear una cuenta nueva</h2>
+        
+        <form action="registro.php" method="POST">
+            <div style="margin-bottom: 15px;">
+                <input type="text" name="nuevo_usuario" placeholder="Elige un nombre de usuario" required style="width: 90%; padding: 10px;">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <input type="password" name="nueva_password" placeholder="Crea una contraseña" required style="width: 90%; padding: 10px;">
+            </div>
+            <button type="submit" class="boton-ayuda" style="width: 100%; border: none; cursor: pointer;">Registrarse</button>
+        </form>
+        
+        <br>
+        <a href="index.html">¿Ya tienes cuenta? Inicia sesión aquí</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LF Tortugas - Iniciar Sesión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="tarjeta centrado" style="max-width: 400px; margin: 50px auto;">
+        <h2>Iniciar Sesión</h2>
+        <p id="mensaje-error" style="color: #d8000c; background-color: #ffbaba; padding: 10px; border-radius: 5px; display: none; font-size: 14px;">
+    ❌ Usuario o contraseña incorrectos. Intenta de nuevo.
+</p>
+        <!-- El formulario envía los datos a login.php -->
+        <form action="login.php" method="POST">
+            <div style="margin-bottom: 15px;">
+                <input type="text" name="usuario" placeholder="Usuario" required style="width: 90%; padding: 10px;">
+            </div>
+            <div style="margin-bottom: 15px;">
+                <input type="password" name="password" placeholder="Contraseña" required style="width: 90%; padding: 10px;">
+            </div>
+            <button type="submit" class="boton-ayuda" style="width: 100%; border: none; cursor: pointer;">Entrar</button>
+            <br><br>
+<a href="registro.html">¿No tienes cuenta? Crea una aquí</a>
+        </form>
+    </div>
+    <script>
+    // Buscamos en la URL si existe la variable "error"
+    const parametros = new URLSearchParams(window.location.search);
+    
+    if (parametros.has('error')) {
+        // Si hay error, mostramos la caja roja
+        document.getElementById('mensaje-error').style.display = 'block';
+        
+        // (Opcional) Limpia la URL después de 3 segundos para que no se quede ahí siempre
+        setTimeout(() => {
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }, 3000);
+    }
+</script>
+</body>
+</html>
